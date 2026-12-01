@@ -8,7 +8,7 @@ public partial class Form1 : Form
     {
         Dock = DockStyle.Fill,
         TextAlign = ContentAlignment.MiddleCenter,
-        UseMnemonic = false // exibe o caractere & normalmente
+        UseMnemonic = false
     };
 
     public Form1()
@@ -19,7 +19,7 @@ public partial class Form1 : Form
         ClientSize = new Size(600, 150);
         Controls.Add(_rotulo);
 
-        // A cada segundo, consulta qual janela está em uso.
+        // A cada segundo, consulta qual janela está em uso
         _timer.Tick += AtualizarTela;
         _timer.Start();
 
