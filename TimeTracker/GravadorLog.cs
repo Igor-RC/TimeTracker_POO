@@ -3,14 +3,14 @@ using System.Text;
 
 namespace TimeTracker;
 
-// Grava os intervalos de uso em um arquivo CSV (abre no Excel).
+// grava os intervalos de uso em um arquivo .CSV
 public class GravadorLog
 {
     private readonly StringBuilder _pendente = new();
 
     public string Caminho { get; }
 
-    // Verdadeiro quando há linhas que ainda não foram para o arquivo.
+    // verdadeiro quando há linhas que ainda não foram para o arquivo
     public bool TemPendencias => _pendente.Length > 0;
 
     public GravadorLog()
@@ -36,7 +36,7 @@ public class GravadorLog
         Salvar();
     }
 
-    // Se o arquivo estiver bloqueado (aberto no Excel), tenta de novo depois.
+    // se o arquivo estiver bloqueado (aberto), tenta de novo depois
     public void Salvar()
     {
         if (!TemPendencias)
@@ -49,11 +49,11 @@ public class GravadorLog
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
         {
-            // As linhas continuam guardadas em memória.
+            // as linhas continuam guardadas em memória
         }
     }
 
-    // Coloca o texto entre aspas e impede que o Excel o trate como fórmula.
+    // coloca o texto entre aspas e impede que o Excel o trate como fórmula
     private static string Proteger(string texto)
     {
         if (texto.Length > 0 && "=+-@".Contains(texto[0]))
