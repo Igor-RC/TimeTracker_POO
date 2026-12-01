@@ -2,7 +2,7 @@ using System.Net.Mail;
 
 namespace TimeTracker;
 
-// Interface gráfica: recebe as ações do usuário e usa as demais classes.
+// interface gráfica: recebe as ações do usuário e usa as demais classes
 public class FormPrincipal : Form
 {
     private readonly MonitorJanela _monitor = new();
@@ -131,7 +131,7 @@ public class FormPrincipal : Form
         _timer.Start();
     }
 
-    // Executado a cada segundo.
+    // executado a cada segundo
     private void Ler()
     {
         JanelaAtiva? janela = _monitor.ObterJanelaAtiva();
@@ -202,7 +202,7 @@ public class FormPrincipal : Form
             return;
         }
 
-        // O Google exibe a senha de app em blocos separados por espaços.
+        // o google exibe a senha de app em blocos separados por espaços
         if (servidor.Equals("smtp.gmail.com", StringComparison.OrdinalIgnoreCase))
             senha = senha.Replace(" ", "");
 
@@ -250,7 +250,7 @@ public class FormPrincipal : Form
 
     private void AoFechar(object? sender, FormClosingEventArgs e)
     {
-        // Ao fechar durante o monitoramento, encerra e mostra o resumo.
+        // ao fechar durante o monitoramento, encerra e mostra o resumo
         if (_timer.Enabled)
             Parar(mostrarResumo: e.CloseReason != CloseReason.WindowsShutDown);
         else
