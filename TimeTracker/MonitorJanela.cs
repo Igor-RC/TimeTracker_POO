@@ -3,10 +3,10 @@ using System.Text;
 
 namespace TimeTracker;
 
-// Serviço: esconde os detalhes da API do Windows (encapsulamento).
+// esconde os detalhes da API do Windows (encapsulamento)
 public class MonitorJanela
 {
-    // Retorna null quando não há janela ativa identificável.
+    // retorna null quando não há janela ativa
     public JanelaAtiva? ObterJanelaAtiva()
     {
         IntPtr handle = NativeMethods.GetForegroundWindow();
@@ -32,7 +32,7 @@ public class MonitorJanela
         }
         catch (Exception ex) when (ex is ArgumentException or InvalidOperationException)
         {
-            // O processo pode ter sido encerrado entre as duas chamadas.
+            // o processo pode ter sido encerrado entre as duas chamadas
             return "Desconhecido";
         }
     }
