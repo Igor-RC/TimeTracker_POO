@@ -2,7 +2,7 @@ using System.Text;
 
 namespace TimeTracker;
 
-// Soma os intervalos por aplicativo e monta o texto do relatório.
+// soma os intervalos por aplicativo e monta o texto do relatório
 public static class GeradorResumo
 {
     public static List<ResumoAplicativo> Gerar(IEnumerable<RegistroUso> registros)
