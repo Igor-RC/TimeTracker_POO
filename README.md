@@ -31,3 +31,8 @@ TESTES SUGERIDOS
 LIMITAÇÕES
 - Tempo parado, sem usar teclado ou mouse, continua sendo contado.
 - O log contém os títulos das janelas; o anexo é opcional por isso.
+
+
+
+https://github.com/user-attachments/assets/2258f8fe-9015-4895-b73e-5886d897cb07
+
