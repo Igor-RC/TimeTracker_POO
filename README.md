@@ -1,5 +1,7 @@
 TIME TRACKER - Monitor de Atividades para Produtividade
 
+Pasta Google Drive: https://drive.google.com/drive/folders/1aJJ0--1mJiGdtR9r2tiFJxxqR5qup2F_?usp=sharing
+
 COMO EXECUTAR
 1. Extraia o ZIP em uma pasta.
 2. Abra o arquivo TimeTracker.slnx no Visual Studio 2026.
@@ -32,7 +34,8 @@ LIMITAÇÕES
 - Tempo parado, sem usar teclado ou mouse, continua sendo contado.
 - O log contém os títulos das janelas; o anexo é opcional por isso.
 
-
+# Prévia do vídeo!
+## O vídeo completo pode ser baixado ou acessado na pasta do Google Drive.
 
 https://github.com/user-attachments/assets/2258f8fe-9015-4895-b73e-5886d897cb07
 
