@@ -3,7 +3,7 @@ namespace TimeTracker;
 // transforma as leituras feitas a cada segundo em intervalos de uso
 public class RastreadorTempo
 {
-    // um intervalo maior que este entre leituras indica que o computador ficou suspenso, esse período não é contado
+    // um intervalo maior que este entre leituras indica que o computador ficou suspenso, esse periodo nao e contado
     private static readonly TimeSpan PausaMaxima = TimeSpan.FromSeconds(5);
 
     private readonly List<RegistroUso> _registros = new();
@@ -34,14 +34,14 @@ public class RastreadorTempo
         return encerrado;
     }
 
-    // fecha o último intervalo quando o monitoramento termina
+    // fecha o ultimo intervalo quando o monitoramento termina
     public RegistroUso? Finalizar(DateTime agora)
     {
         bool houvePausa = agora - _ultimaLeitura > PausaMaxima;
         return Encerrar(houvePausa ? _ultimaLeitura : agora);
     }
 
-    // intervalos já encerrados mais o que ainda está em andamento
+    // intervalos ja encerrados mais o que ainda esta em andamento
     public IEnumerable<RegistroUso> RegistrosComAtual()
     {
         if (_janelaAtual is null)
