@@ -10,7 +10,7 @@ public class GravadorLog
 
     public string Caminho { get; }
 
-    // verdadeiro quando há linhas que ainda não foram para o arquivo
+    // verdadeiro quando ha linhas que ainda nao foram para o arquivo
     public bool TemPendencias => _pendente.Length > 0;
 
     public GravadorLog()
@@ -49,11 +49,10 @@ public class GravadorLog
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
         {
-            // as linhas continuam guardadas em memória
+            // as linhas continuam guardadas em memoria
         }
     }
 
-    // coloca o texto entre aspas e impede que o Excel o trate como fórmula
     private static string Proteger(string texto)
     {
         if (texto.Length > 0 && "=+-@".Contains(texto[0]))
