@@ -2,11 +2,10 @@ using System.Diagnostics;
 using System.Text;
 
 namespace TimeTracker;
-
 // esconde os detalhes da API do Windows (encapsulamento)
 public class MonitorJanela
 {
-    // retorna null quando não há janela ativa
+    // retorna null quando não ha janela ativa
     public JanelaAtiva? ObterJanelaAtiva()
     {
         IntPtr handle = NativeMethods.GetForegroundWindow();
