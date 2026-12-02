@@ -3,14 +3,14 @@ using System.Text;
 
 namespace TimeTracker;
 
-// reune as funções da DLL de sistema user32 usadas pelo programa
+// reune as funcoes da DLL de sistema user32 usadas pelo programa
 internal static class NativeMethods
 {
     // retorna o identificador da janela em primeiro plano
     [DllImport("user32.dll")]
     internal static extern IntPtr GetForegroundWindow();
 
-    // copia o título da janela
+    // copia o titulo da janela
     [DllImport("user32.dll", CharSet = CharSet.Unicode)]
     internal static extern int GetWindowText(IntPtr hWnd, StringBuilder texto, int tamanhoMaximo);
 
