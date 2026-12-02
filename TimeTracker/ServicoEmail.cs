@@ -4,7 +4,7 @@ using System.Text;
 
 namespace TimeTracker;
 
-// envia o relatório por SMTP somente para o próprio usuário
+// envia o relatorio por SMTP somente para o proprio usuario
 public class ServicoEmail
 {
     private readonly ConfiguracaoEmail _config;
@@ -16,7 +16,7 @@ public class ServicoEmail
 
     public async Task EnviarAsync(string corpo, string? caminhoAnexo = null)
     {
-        // remetente e destinatário são o mesmo endereço
+        // remetente e destinatario sao o mesmo endereco
         using var mensagem = new MailMessage(_config.Endereco, _config.Endereco)
         {
             Subject = $"Relatório de uso - {DateTime.Now:dd/MM/yyyy HH:mm}",
@@ -35,7 +35,7 @@ public class ServicoEmail
             Credentials = new NetworkCredential(_config.Endereco, _config.Senha)
         };
 
-        // cancela o envio se o servidor não responder em 30 segundos
+        // cancela o envio se o servidor nao responder em 30 segundos
         using var limite = new CancellationTokenSource(TimeSpan.FromSeconds(30));
         await cliente.SendMailAsync(mensagem, limite.Token);
     }
