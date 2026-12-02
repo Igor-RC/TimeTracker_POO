@@ -19,7 +19,7 @@ public partial class Form1 : Form
         ClientSize = new Size(600, 150);
         Controls.Add(_rotulo);
 
-        // A cada segundo, consulta qual janela está em uso
+        // a cada segundo, consulta qual janela esta em uso
         _timer.Tick += AtualizarTela;
         _timer.Start();
 
