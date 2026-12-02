@@ -2,7 +2,7 @@ using System.Net.Mail;
 
 namespace TimeTracker;
 
-// interface gráfica: recebe as ações do usuário e usa as demais classes
+// interface grafica: recebe as acoes do usuario e usa as demais classes
 public class FormPrincipal : Form
 {
     private readonly MonitorJanela _monitor = new();
@@ -202,7 +202,7 @@ public class FormPrincipal : Form
             return;
         }
 
-        // o google exibe a senha de app em blocos separados por espaços
+        // o google exibe a senha de app em blocos separados por espacos
         if (servidor.Equals("smtp.gmail.com", StringComparison.OrdinalIgnoreCase))
             senha = senha.Replace(" ", "");
 
